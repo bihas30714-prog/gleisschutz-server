@@ -1,0 +1,712 @@
+{
+  "manifest": {
+    "manifestVersion": "2026.4.1",
+    "generatedAt": "2026-04-30T12:00:00.000Z",
+    "totalPackages": 6,
+    "totalArticles": 16,
+    "packages": [
+      {
+        "id": "pkg-db-ril132",
+        "code": "DB Ril 132 / 406",
+        "category": "DB",
+        "version": "2026.4.1",
+        "lastUpdated": "2026-04-15",
+        "estimatedSize": "460 KB",
+        "itemCount": 4
+      },
+      {
+        "id": "pkg-dguv-uvv",
+        "code": "DGUV-V 77 / 78",
+        "category": "UVV",
+        "version": "2026.3.0",
+        "lastUpdated": "2026-03-20",
+        "estimatedSize": "410 KB",
+        "itemCount": 3
+      },
+      {
+        "id": "pkg-eba-reg",
+        "code": "EBA Vorschriften",
+        "category": "EBA",
+        "version": "2026.4.0",
+        "lastUpdated": "2026-04-01",
+        "estimatedSize": "390 KB",
+        "itemCount": 2
+      },
+      {
+        "id": "pkg-signal-ro",
+        "code": "DB Ril 301 / Signalbuch",
+        "category": "SIGNALE",
+        "version": "2026.2.2",
+        "lastUpdated": "2026-02-28",
+        "estimatedSize": "330 KB",
+        "itemCount": 3
+      },
+      {
+        "id": "pkg-notfall-rettung",
+        "code": "DB Ril 123.01 / Notfall",
+        "category": "NOTFALL",
+        "version": "2026.1.5",
+        "lastUpdated": "2026-01-30",
+        "estimatedSize": "320 KB",
+        "itemCount": 2
+      },
+      {
+        "id": "pkg-arbzg-bahn",
+        "code": "ArbZG & Tarifrecht",
+        "category": "ARBEITSRECHT",
+        "version": "2026.3.1",
+        "lastUpdated": "2026-03-15",
+        "estimatedSize": "280 KB",
+        "itemCount": 2
+      }
+    ]
+  },
+  "packages": [
+    {
+      "id": "pkg-db-ril132",
+      "code": "DB Ril 132 / 406",
+      "category": "DB",
+      "titleAr": "حزمة لوائح دويتشه بان لتأمين مواقع العمل (DB Ril 132 & 406)",
+      "titleDe": "DB Richtlinie 132 & 406: Sicherung von Arbeitsstellen im Gleisbereich",
+      "descAr": "القواعد الأساسية المعتمدة لحماية الأفراد في نطاق السكك الحديدية، تنظيم أدوار مراقبي الموقع (SichAuf) وحراس السلامة (Sipo)، الحواجز الواقية، والمسافات الآمنة.",
+      "descDe": "Vollständige Vorgaben für Sicherungsaufsicht, Sicherungsposten (Sipo), Feste Absperrungen, Sicherheitsräume und Betra-Anweisungen.",
+      "version": "2026.4.1",
+      "lastUpdated": "2026-04-15",
+      "estimatedSize": "460 KB",
+      "itemCount": 4,
+      "colorTheme": "border-red-500 bg-red-500/10 text-[#EC0016]",
+      "iconName": "Shield",
+      "items": [
+        {
+          "id": "ril-132-0111",
+          "code": "DB Ril 132.0111",
+          "category": "DB",
+          "titleAr": "المبادئ الأساسية للتأمين وتوزيع المسؤوليات الميدانية",
+          "titleDe": "Grundsätze der Sicherung und Aufgabenverteilung",
+          "summaryAr": "تحدد شروط بدء العمل: لا يجوز لأي عامل النزول للمسار دون وجود تعليمات أمان يومية مكتوبة (Sicherungsanweisung) ووجود Sicherungsaufsicht مرخص.",
+          "summaryDe": "Kein Betreten des Gleisbereichs ohne schriftliche Sicherungsanweisung. Rollenverteilung zwischen SichAuf und Unternehmer.",
+          "effectiveDate": "2025-11-15",
+          "version": "v2.1",
+          "keywords": [
+            "SichAuf",
+            "Sicherungsanweisung",
+            "Verantwortung",
+            "Grundsätze",
+            "تأمين",
+            "مسؤولية"
+          ],
+          "sections": [
+            {
+              "titleAr": "اشتراط التعليمات المكتوبة قبل بدء العمل",
+              "titleDe": "Schriftliche Sicherungsanweisung vor Arbeitsbeginn",
+              "contentAr": "يُحظر منعاً باتاً نزول العمال أو المعدات إلى نطاق الخطر قبل توقيع تعليمات التأمين اليومية من قبل مراقب السلامة (Sicherungsaufsicht) وتفهيم جميع العاملين بمخاطر الموقع ومسارات الهروب.",
+              "contentDe": "Vor Beginn der Arbeiten muss die Sicherungsaufsicht (SichAuf) die Sicherungsanweisung aushändigen und die Beschäftigten über Gefahrenbereich, Sicherheitsräume und Fluchtwege unterweisen.",
+              "legalParagraph": "Ril 132.0111 Abschnitt 2 Abs. 1-4",
+              "criticalRules": [
+                "يجب التحقق من تراخيص جميع العاملين في الموقع قبل النزول للمسار.",
+                "يمنع تفويض مهام الحراسة لغير المؤهلين حاملي رخصة Sipo سارية.",
+                "في حال تغير الظروف الجوية أو موقع العمل، يلزم إصدار ملحق فوري للتعليمات."
+              ]
+            },
+            {
+              "titleAr": "دور ومسؤوليات حارس سلامة المسار (Sipo)",
+              "titleDe": "Aufgaben und Pflichten des Sicherungspostens (Sipo)",
+              "contentAr": "مهمة حارس السلامة Sipo هي المراقبة البصرية الحصرية لمسارات القطارات القادمة وإطلاق إشارة التحذير في الوقت المحدد. يُحظر عليه تماماً المشاركة في أي عمل يدوي أو الانشغال بالهاتف المحمول.",
+              "contentDe": "Der Sipo darf während seiner Sicherungstätigkeit mit keinen anderen Arbeiten betraut werden. Mobiltelefonnutzung ist strengstens untersagt.",
+              "legalParagraph": "Ril 132.0111 Abschnitt 4 Abs. 2",
+              "criticalRules": [
+                "حظر حمل الهاتف أو وضع سماعات الرأس أثناء الحراسة الحية.",
+                "تمركز الحارس في نقطة رؤية تضمن زمن اقتراب لا يقل عن زمن الإخلاء + زمن الأمان (mind. 15 Sekunden).",
+                "استخدام بوق التحذير متعدد النغمات (Mehrklanghorn) المعتمد رسمياً."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ril-132-0118",
+          "code": "DB Ril 132.0118",
+          "category": "DB",
+          "titleAr": "تحديد نطاق الخطر (Gefahrenbereich) ومسافات الأمان حسب السرعة",
+          "titleDe": "Bestimmung des Gefahrenbereichs nach Fahrgeschwindigkeit",
+          "summaryAr": "تحديد مسافة الخطر: 2.0 متر لسرعات حتى 160 كم/س، و 2.5 متر حتى 280 كم/س، و 3.0 متر للسرعات الفائقة مع حساب تيار الهواء.",
+          "summaryDe": "Gefahrenbereich beträgt 2,0 m bis 160 km/h und 2,5 m bis 280 km/h ab Gleisachse bzw. Schienenaußenkante.",
+          "effectiveDate": "2025-05-20",
+          "version": "v3.0",
+          "keywords": [
+            "Gefahrenbereich",
+            "Abstand",
+            "Geschwindigkeit",
+            "نطاق الخطر",
+            "مسافة الأمان"
+          ],
+          "sections": [
+            {
+              "titleAr": "أبعاد نطاق الخطر الهندسي",
+              "titleDe": "Geometrische Abmessungen des Gefahrenbereichs",
+              "contentAr": "يبدأ نطاق الخطر من مسافة 2.0 متر أفقياً عن حافة القضيب الخارجية لخطوط السرعة حتى 160 كم/س، ويمتد عمودياً حتى ارتفاع 3.05 متر فوق مستوى السكة، شاملاً نطاق التيارات الهوائية للقطارات.",
+              "contentDe": "Der Gefahrenbereich umfasst den Raum, der durch das Lichtraumprofil und die aerodynamischen Sogwirkungen des vorbeifahrenden Zuges gefährdet ist.",
+              "legalParagraph": "Ril 132.0118 Tab. 1 & Bild 2",
+              "criticalRules": [
+                "السرعة v ≤ 160 km/h: مسافة الأمان 2.00 م من حافة القضيب.",
+                "السرعة 160 < v ≤ 280 km/h: مسافة الأمان 2.50 م مع احتساب ضغط الهواء.",
+                "السرعة v > 280 km/h: مسافة الأمان 3.00 م ويمنع الحراسة اليدوية الفردية."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ril-132-0123",
+          "code": "DB Ril 132.0123",
+          "category": "DB",
+          "titleAr": "الحواجز الواقية الثابتة (Feste Absperrung - FA)",
+          "titleDe": "Feste Absperrung (FA) und bauliche Schutzmaßnahmen",
+          "summaryAr": "شروط استخدام الحواجز المعدنية الصلبة بارتفاع لا يقل عن 1.0 متر لمنع تسلل العمال أو المعدات إلى المسار النشط المجاور.",
+          "summaryDe": "Vorgaben für die feste Absperrung bei Gleisbauarbeiten neben befahrenen Nachbargleisen. Mindesthöhe 1,0 m.",
+          "effectiveDate": "2026-01-10",
+          "version": "v1.8",
+          "keywords": [
+            "Feste Absperrung",
+            "Absperrposten",
+            "Nachbargleis",
+            "حواجز",
+            "مسار مجاور"
+          ],
+          "sections": [
+            {
+              "titleAr": "المواصفات الفنية والتركيب",
+              "titleDe": "Technische Anforderungen und Montage",
+              "contentAr": "تعتبر الحواجز الواقية الثابتة الوسيلة الأكثر أماناً لحماية العمال عند العمل بجوار مسار نشط، ويجب أن تتحمل ضغط الهواء الناجم عن مرور القطارات وتثبت بإحكام في السكة.",
+              "contentDe": "Die FA muss staudruckfest sein und darf bei Zugbegegnungen nicht in den lichten Raum des aktiven Gleises kippen.",
+              "legalParagraph": "Ril 132.0123 Abs. 3",
+              "criticalRules": [
+                "ارتفاع الحاجز لا يقل عن 100 سم من سطح المشي.",
+                "مسافة التركيب بين الحاجز والمسار النشط لا تقل عن المسافة المحددة في Betra.",
+                "فحص استقرار التثبيت يومياً قبل بدء وردية العمل."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ril-406-0101",
+          "code": "DB Ril 406.0101",
+          "category": "DB",
+          "titleAr": "تعليمات التشغيل والبناء الخاصة (Betra) والتنسيق مع مأمور الحركة (Fdl)",
+          "titleDe": "Betriebs- und Bauanweisung (Betra) & Koordination mit Fdl",
+          "summaryAr": "كيفية قراءة وفهم وثيقة Betra الرسمية، فترات الحظر المجدولة (Sperrpausen)، وإجراءات حجز المسار وتسجيل الخروج.",
+          "summaryDe": "Regelt die Umsetzung der Betra, Gleissperrungen, Gleisfreimeldung und die zwingende Rückmeldung an den Fahrdienstleiter.",
+          "effectiveDate": "2025-08-01",
+          "version": "v2.0",
+          "keywords": [
+            "Betra",
+            "Fdl",
+            "Sperrpause",
+            "Freimeldung",
+            "حظر",
+            "مأمور الحركة"
+          ],
+          "sections": [
+            {
+              "titleAr": "بروتوكول حجز المسار وإلغاء الحظر",
+              "titleDe": "Gleissperrung und Rückgabe an den Betrieb",
+              "contentAr": "يتم طلب حظر المسار هاتفياً وموثقاً عبر سجل Fernsprechbuch مع ذكر رقم Betra والمقطع المحدد، ولا يجوز بدء أي عمل على السكة قبل تأكيد مأمور الحركة (Fdl) لحظر المسار تماماً.",
+              "contentDe": "Die Sperrung erfolgt fernmündlich mit fester Sprechformel: 'Gleis ... von ... bis ... für Arbeiten nach Betra Nr. ... gesperrt'.",
+              "legalParagraph": "Ril 406.0101 Abschn. 4.2",
+              "criticalRules": [
+                "استخدام الصيغة الهاتفية الرسمية المعتمدة حرفياً.",
+                "تدوين رقم برقية الحظر (Sperrnummer) ووقت التفعيل فوراً.",
+                "إلغاء الحظر فقط بعد مغادرة كافة العمال والمعدات والتأكد من خلو المسار."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pkg-dguv-uvv",
+      "code": "DGUV-V 77 / 78",
+      "category": "UVV",
+      "titleAr": "لوائح الوقاية من الحوادث والتأمين القانوني (DGUV & UVV)",
+      "titleDe": "DGUV Vorschrift 77 & 78: Arbeiten im Bereich von Gleisen & Fahrleitungen",
+      "descAr": "لوائح نقابة مهن السكك الحديدية الملزمة قانوناً: تدابير الوقاية من الحوادث، معدات الوقاية الشخصية (PSA)، ومخاطر الجهد العالي 15,000 فولت في كابلات التماس.",
+      "descDe": "Gesetzliche Unfallversicherungsvorschriften, PSA-Warnkleidung EN ISO 20471 Klasse 3, 15 kV Oberleitungssicherheit und Bahnerdung.",
+      "version": "2026.3.0",
+      "lastUpdated": "2026-03-20",
+      "estimatedSize": "410 KB",
+      "itemCount": 3,
+      "colorTheme": "border-emerald-500 bg-emerald-500/10 text-emerald-600",
+      "iconName": "HardHat",
+      "items": [
+        {
+          "id": "dguv-v77",
+          "code": "DGUV Vorschrift 77",
+          "category": "UVV",
+          "titleAr": "لوائح الوقاية من حوادث السكك الحديدية (UVV Gleisbau)",
+          "titleDe": "Unfallverhütungsvorschrift - Arbeiten im Bereich von Gleisen",
+          "summaryAr": "المعايير القانونية الإلزامية لحماية العمال من مخاطر القطارات وعربات المناورة والآلات الثقيلة العاملة على المسار.",
+          "summaryDe": "UVV zum Schutz vor den Gefahren des Eisenbahnbetriebs bei Bau-, Instandhaltungs- und Vermessungsarbeiten.",
+          "effectiveDate": "2024-08-01",
+          "version": "v4.2",
+          "keywords": [
+            "DGUV",
+            "UVV",
+            "Versicherung",
+            "PSA",
+            "وقاية",
+            "حوادث",
+            "قانون"
+          ],
+          "sections": [
+            {
+              "titleAr": "معدات الحماية الفردية الإلزامية (PSA)",
+              "titleDe": "Persönliche Schutzausrüstung (PSA) Vorgaben",
+              "contentAr": "يجب على كل متواجد في نطاق السكك ارتداء ملابس تحذيرية عاكسة باللون البرتقالي التحذيري مطابقة للمواصفة EN ISO 20471 من الفئة 3، بالإضافة إلى حذاء أمان S3 بنعل مقاوم للانزلاق وخوذة أمان معتمدة.",
+              "contentDe": "Warnkleidung nach EN ISO 20471 Klasse 3 (fluoreszierend orange-rot) ist zwingend vorgeschrieben. Sicherheitsschuhe S3 mit Knöchelschutz.",
+              "legalParagraph": "DGUV Vorschrift 77 § 5",
+              "criticalRules": [
+                "يُمنع ارتداء ملابس عاكسة باللون الأصفر الفاتح بالقرب من إشارات السكك.",
+                "ارتداء خوذة أمان مع حزام ذقن عند العمل بالقرب من الآلات أو خطوط الكهرباء.",
+                "نظارات واقية وسدادات أذن في مواقع العمل التي تتجاوز فيها الضوضاء 85 ديسيبل."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dguv-v78",
+          "code": "DGUV Vorschrift 78",
+          "category": "UVV",
+          "titleAr": "السلامة من مخاطر خطوط التماس الكهربائي الهوائية (15,000 فولت)",
+          "titleDe": "Arbeiten in der Nähe von elektrischen Fahrleitungen (15 kV)",
+          "summaryAr": "خطوط القطارات الألمانية تعمل بجهد 15 كيلوفولت تيار متردد. يجب الحفاظ دائماً على مسافة أمان لا تقل عن 1.5 متر للشخص و 3.0 أمتار للمعدات الثقيلة.",
+          "summaryDe": "Elektrische Gefährdung durch 15.000 V Bahnstrom. Mindestabstand 1,5 m für Personen und 3,0 m für Baumaschinen.",
+          "effectiveDate": "2025-02-15",
+          "version": "v3.1",
+          "keywords": [
+            "Oberleitung",
+            "15kV",
+            "Bahnstrom",
+            "Erdung",
+            "جهد عالي",
+            "كهرباء",
+            "تأريض"
+          ],
+          "sections": [
+            {
+              "titleAr": "مسافات الأمان الكهربائية وقواعد التأريض",
+              "titleDe": "Elektrische Schutzabstände & Bahnerdung",
+              "contentAr": "يُعتبر أي سلك هوائي واقعاً تحت الجهد الكهربائي القاتل حتى يتم فصل التيار وتأريض الخط بواسطة فني تأريض معتمد (Bahnerder) وتركيب قضبان التأريض وتثبيتها بالقضيب الأرضي.",
+              "contentDe": "Alle Teile der Oberleitungsanlage gelten als unter Spannung stehend, solange die Freischaltung und Bahnerdung nicht nachgewiesen sind.",
+              "legalParagraph": "DGUV Vorschrift 78 § 6 & DB Ril 997",
+              "criticalRules": [
+                "مسافة الأمان الدنيا للأشخاص العاديين وأدواتهم اليدوية: 1.50 متر.",
+                "مسافة الأمان للرافعات والمعدات الثقيلة ذات الأذرع الممتدة: 3.00 أمتار.",
+                "في حالة سقوط كابل كهربائي على الأرض: البقاء على بعد 10 أمتار والقفز بقدمين ملتصقتين."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dguv-r101-024",
+          "code": "DGUV Regel 101-024",
+          "category": "UVV",
+          "titleAr": "مسارات الهروب وأماكن اللجوء الآمنة (Sicherheitsräume)",
+          "titleDe": "Sicherheitsräume und Fluchtwege im Gleisbereich",
+          "summaryAr": "تحديد أماكن الأمان التي يفر إليها العمال عند سماع إشارة التحذير، وشروط خلو مسارات الهروب من العوائق والمعدات.",
+          "summaryDe": "Festlegung von Sicherheitsräumen bei Annäherung von Fahrten. Fluchtwege müssen frei von Stolperstellen gehalten werden.",
+          "effectiveDate": "2025-06-01",
+          "version": "v2.5",
+          "keywords": [
+            "Sicherheitsraum",
+            "Fluchtweg",
+            "ملاذ آمن",
+            "مسار هروب"
+          ],
+          "sections": [
+            {
+              "titleAr": "متطلبات مسار الهروب",
+              "titleDe": "Anforderungen an den Fluchtweg",
+              "contentAr": "يجب ألا تزيد مسافة الوصول إلى مكان الأمان عن مسافة يمكن قطعها مشياً خلال زمن التحذير المتاح. يجب أن تكون الأرضية خالية تماماً من الكابلات أو الأنابيب التي تسبب التعثر.",
+              "contentDe": "Der Sicherheitsraum muss mindestens 0,80 m breit und 2,00 m hoch sein. Fluchtwege dürfen nicht durch Schotterhaufen blockiert werden.",
+              "legalParagraph": "DGUV Regel 101-024 Abschn. 3.4",
+              "criticalRules": [
+                "عدم وضع المعدات أو حقائب الظهر في مسار الهروب.",
+                "في الأنفاق: استخدام فجوات الأمان الجدارية (Nischen) المضيئة.",
+                "التوجه فوراً لمكان الأمان عند أول نغمة لبوق التحذير."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pkg-eba-reg",
+      "code": "EBA Vorschriften",
+      "category": "EBA",
+      "titleAr": "لوائح واعتمادات الهيئة الاتحادية للسكك الحديدية (EBA)",
+      "titleDe": "EBA Leitfäden: ATWS-Zulassung, Tauglichkeit & Baustellenaufsicht",
+      "descAr": "التشريعات الحكومية الفيدرالية الصادرة عن Eisenbahn-Bundesamt: اعتماد أجهزة الإنذار الآلي، الفحوصات الطبية والنفسية لحراس السلامة، ومراقبة الجودة.",
+      "descDe": "Vorgaben des Eisenbahn-Bundesamtes für automatische Warnsysteme (ATWS), medizinische Tauglichkeitsuntersuchung und hoheitliche Sicherheitskontrollen.",
+      "version": "2026.4.0",
+      "lastUpdated": "2026-04-01",
+      "estimatedSize": "390 KB",
+      "itemCount": 2,
+      "colorTheme": "border-blue-500 bg-blue-500/10 text-blue-600",
+      "iconName": "Building2",
+      "items": [
+        {
+          "id": "eba-leitfaden-4-1",
+          "code": "EBA Leitfaden 4.1",
+          "category": "EBA",
+          "titleAr": "إرشادات اعتماد وتشغيل أنظمة التحذير التلقائي (ATWS)",
+          "titleDe": "Zulassungsrichtlinie für automatische Warnsysteme (ATWS)",
+          "summaryAr": "المتطلبات الفنية والتشغيلية لأنظمة الإنذار الأوتوماتيكي الصوتية والضوئية التي تكتشف اقتراب القطارات عبر أجهزة استشعار في القضبان.",
+          "summaryDe": "Regelt die Typzulassung, Reichweite der Signalgeber (Hupen und Blitze) und Redundanz bei automatischen Warnsystemen im Gleis.",
+          "effectiveDate": "2026-02-10",
+          "version": "v4.1",
+          "keywords": [
+            "ATWS",
+            "EBA",
+            "Zulassung",
+            "Warnsystem",
+            "إنذار تلقائي",
+            "حساسات"
+          ],
+          "sections": [
+            {
+              "titleAr": "شروط مستوى الصوت والتغطية الضوئية",
+              "titleDe": "Schalldruckpegel und optische Warnung",
+              "contentAr": "يجب أن يتجاوز صوت بوق ATWS ضوضاء الآلات العاملة في الموقع بمقدار لا يقل عن 10 ديسيبل (A) في كل نقطة يتواجد فيها عامل، مع إطلاق وميض ضوئي مكثف بزاوية 360 درجة.",
+              "contentDe": "Der A-bewertete Schalldruckpegel des Warnsignals muss den Störschallpegel der Baumaschinen an jedem Arbeitsplatz um mindestens 10 dB übersteigen.",
+              "legalParagraph": "EBA Leitfaden 4.1 Abschn. 5.2",
+              "criticalRules": [
+                "فحص تشغيلي يومي لوحدات الإنذار وأجهزة الكشف اللاسلكية قبل العمل.",
+                "توفير بطاريات احتياطية تضمن التشغيل لمدة لا تقل عن 12 ساعة متواصلة.",
+                "في حالة حدوث عطل في جهاز الإرسال: إيقاف العمل فوراً والانتقال للحراسة البشرية (Sipo)."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eba-tauglichkeit",
+          "code": "EBA Tauglichkeit 2026",
+          "category": "EBA",
+          "titleAr": "المتطلبات الصحية والبدنية والنفسية لكوادر الأمان (Sipo & SichAuf)",
+          "titleDe": "EBA-Tauglichkeitsrichtlinie für betriebliche Sicherungskräfte",
+          "summaryAr": "الفحوصات الطبية الدورية الإلزامية: حدة البصر، السمع الدقيق للترددات الصوتية لأبواق التحذير، الفحص المخبري، واختبارات الاستجابة وسرعة رد الفعل.",
+          "summaryDe": "Festlegung der Tauglichkeitsstufen TfV / EBA für Sehvermögen, Gehör und Reaktionsgeschwindigkeit bei Sicherungskräften.",
+          "effectiveDate": "2026-04-01",
+          "version": "v3.0",
+          "keywords": [
+            "Tauglichkeit",
+            "Untersuchung",
+            "Gehör",
+            "Sehen",
+            "فحص طبي",
+            "لياقة",
+            "سمع"
+          ],
+          "sections": [
+            {
+              "titleAr": "فترات الفحص وإلزامية الشهادة الطبية",
+              "titleDe": "Untersuchungsfristen und Zertifikatsnachweis",
+              "contentAr": "يجب تجديد فحص اللياقة الطبية كل 3 سنوات للعمال دون سن 40 عاماً، وكل سنة للعمال فوق سن 40 عاماً. يُحظر العمل في الموقع إذا انتهت صلاحية الشهادة حتى ليوم واحد.",
+              "contentDe": "Untersuchungsintervalle: bis zum 40. Lebensjahr alle 3 Jahre, ab dem 40. Lebensjahr jährlich durch einen vom EBA zugelassenen Bahnarzt.",
+              "legalParagraph": "EBA Tauglichkeitsrichtlinie § 8",
+              "criticalRules": [
+                "امتلاك سمع سليم قادر على تمييز بوق التحذير على مسافة لا تقل عن 200 متر.",
+                "رؤية ألوان سليمة (عدم وجود عمى ألوان كامل أو جزئي بين الأحمر والأخضر والأصفر).",
+                "حظر تعاطي أي أدوية تسبب النعاس أو بطء الاستجابة العصبية أثناء العمل."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pkg-signal-ro",
+      "code": "DB Ril 301 / Signalbuch",
+      "category": "SIGNALE",
+      "titleAr": "كتالوج إشارات السلامة والتحذير الصوتي (Signalbuch & Ro-Signale)",
+      "titleDe": "Signalbuch Ril 301: Akustische Ro-Warnsignale & Deckungssignale",
+      "descAr": "دليل إشارات السكك الحديدية الكامل: نغمات أبواق التحذير Ro 1 و Ro 2 و Ro 3، إشارات إيقاف القطار Sh 0 و Sh 2، وإشارات التحذير المحمولة باليد.",
+      "descDe": "Offizieller Katalog der Rottenwarnsignale (Ro 1, Ro 2, Ro 3), Schutzsignale (Sh 0, Sh 2, Sh 3) und Nothaltsignale im Gleisbau.",
+      "version": "2026.2.2",
+      "lastUpdated": "2026-02-28",
+      "estimatedSize": "330 KB",
+      "itemCount": 3,
+      "colorTheme": "border-amber-500 bg-amber-500/10 text-amber-600",
+      "iconName": "Volume2",
+      "items": [
+        {
+          "id": "signal-ro123",
+          "code": "Signal Ro 1 / 2 / 3",
+          "category": "SIGNALE",
+          "titleAr": "إشارات التحذير الصوتية لورشات السكة (Rottenwarnsignale)",
+          "titleDe": "Rottenwarnsignale (Ro 1, Ro 2, Ro 3)",
+          "summaryAr": "شرح نغمات البوق: Ro 1 (انتبه واقترب القطار)، Ro 2 (أخلِ مسار العمل فوراً)، و Ro 3 (أخلِ المسار المجاور فوراً).",
+          "summaryDe": "Akustische Signale mit dem Mehrklanghorn: Ro 1 (Vorsicht), Ro 2 (Arbeitsgleis räumen), Ro 3 (Nachbargleis räumen).",
+          "effectiveDate": "2025-01-01",
+          "version": "v2.0",
+          "keywords": [
+            "Ro 1",
+            "Ro 2",
+            "Ro 3",
+            "Horn",
+            "Mehrklanghorn",
+            "تحذير",
+            "بوق"
+          ],
+          "sections": [
+            {
+              "titleAr": "الإشارات ونغماتها وسلوك العامل المطلوب",
+              "titleDe": "Signalbilder, Klangfolge und Verhaltensweisen",
+              "contentAr": "عند سماع Ro 1 (نغمة واحدة عالية): الانتباه والالتفات نحو اتجاه القطار. عند سماع Ro 2 (نغمتان متتاليتان بنبرتين مختلفتين): ترك أدوات العمل ومغادرة مسار العمل فوراً نحو مكان الأمان دون تردد.",
+              "contentDe": "Ro 1: Ein langer Ton. Ro 2: Zwei Töne verschiedener Tonhöhe (tief-hoch). Ro 3: Mindestens fünfmal zwei Töne rasch hintereinander.",
+              "legalParagraph": "Ril 301.0701 Signalbuch",
+              "criticalRules": [
+                "Ro 2 يعني الإخلاء الفوري لمسار العمل إلى الملاذ الآمن المخصص.",
+                "Ro 3 يعني وجود حركة قطار سريعة على المسار المجاور؛ يمنع لمس أي أداة.",
+                "الاستجابة للإشارة واجبة على الجميع ولا يجوز مناقشتها مع الحارس أثناء الحدث."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "signal-sh",
+          "code": "Schutzsignale (Sh)",
+          "category": "SIGNALE",
+          "titleAr": "إشارات الحماية الميدانية وإيقاف القطار (Sh 0 & Sh 2 & Sh 3)",
+          "titleDe": "Schutz- und Haltsignale im Gleisbau (Sh 0, Sh 2, Sh 3)",
+          "summaryAr": "إشارة Sh 0 (توقف - خط مقطوع)، إشارة Sh 2 (لوحة حمراء مستطيلة لحماية موقع العمل)، وإشارة Sh 3 (إشارة الخطر الدائرية).",
+          "summaryDe": "Sh 0 (Halt!), Sh 2 (Schutzhalt-Tafel zur Baustellenabsicherung) und Sh 3 (Kreissignal bei drohender Gefahr).",
+          "effectiveDate": "2025-04-10",
+          "version": "v2.1",
+          "keywords": [
+            "Sh 0",
+            "Sh 2",
+            "Sh 3",
+            "Schutzhalt",
+            "توقف",
+            "حماية",
+            "إشارة حمراء"
+          ],
+          "sections": [
+            {
+              "titleAr": "تركيب لوحة Sh 2 الواقية للموقع",
+              "titleDe": "Aufstellung der Sh 2 Schutzhalt-Tafel",
+              "contentAr": "يتم تثبيت لوحة Sh 2 الحمراء العاكسة على مسافة لا تقل عن 50 متراً قبل موقع العمل على رأس السكة، مع إضاءة فانوس أحمر ليلاً لمنع أي قطار من الاقتراب من موقع العمال.",
+              "contentDe": "Die Sh 2 Tafel verbietet jede Weiterfahrt und muss fest am Gleis verschraubt oder verklemmt werden.",
+              "legalParagraph": "Ril 301.0201",
+              "criticalRules": [
+                "تركيب اللوحة قبل بدء أول دقيقة من تفكيك القضبان.",
+                "لا يجوز إزالة اللوحة إلا بأمر شخصي ومباشر من Sicherungsaufsicht.",
+                "في الضباب أو الليل: تشغيل الفانوس الأحمر الثابت على اللوحة إلزامي."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "signal-nothalt",
+          "code": "Signal Zp 9 & Nothalt",
+          "category": "SIGNALE",
+          "titleAr": "إشارة التوقف الطارئ باليد والأعلام (Nothalt-Signal)",
+          "titleDe": "Kreissignal (Sh 3) & Nothaltsignal bei Gefahr im Verzug",
+          "summaryAr": "كيفية إيقاف القطار يدوياً فوراً في حالات الخطر القصوى عبر تحريك الذراع أو الفانوس بحركة دائرية سريعة.",
+          "summaryDe": "Bewegen einer Lampe oder eines Gegenstandes im Kreis zur unverzüglichen Erzwingung einer Schnellbremsung.",
+          "effectiveDate": "2025-09-01",
+          "version": "v1.5",
+          "keywords": [
+            "Nothalt",
+            "Kreissignal",
+            "Sh 3",
+            "طوارئ",
+            "توقف سريع",
+            "دائرة"
+          ],
+          "sections": [
+            {
+              "titleAr": "تنفيذ إشارة التوقف الدائرية",
+              "titleDe": "Ausführung des Nothaltsignals",
+              "contentAr": "عند ملاحظة اقتراب قطار نحو عمال لم يسمعوا التحذير: الوقوف في مكان آمن وتحريك الذراعين أو قطعة قماش أو مصباح يدوي بحركة دائرية واسعة وسريعة نحو سائق القطار، مع النفخ في البوق نغمات متقطعة متكررة.",
+              "contentDe": "Bei Gefahr im Verzug: Bewegen eines Arms, einer roten Fahne oder einer Leuchte im Kreis. Der Lokführer leitet sofort eine Zwangsbremsung ein.",
+              "legalParagraph": "Ril 301.0702",
+              "criticalRules": [
+                "الوقوف خارج نطاق الخطر عند إعطاء الإشارة لسائق القطار.",
+                "استخدام مصباح باللون الأحمر ليلاً إذا توفر، وإلا فأي مصدر ضوء متحرك دائرياً.",
+                "الصراخ وإطلاق أصوات متتالية لتنبيه الزملاء في الموقع بالتزامن."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pkg-notfall-rettung",
+      "code": "DB Ril 123.01 / Notfall",
+      "category": "NOTFALL",
+      "titleAr": "دليل الطوارئ والإنقاذ والحوادث في السكك الحديدية (Notfallmanagement)",
+      "titleDe": "Notfallmanagement & Erste Hilfe im Gleis (DB Ril 123.01)",
+      "descAr": "سلسلة إجراءات الإنقاذ عند وقوع حوادث القطارات أو الصعق الكهربائي، صياغة بلاغ الطوارئ (أسئلة W الخمسة)، وحق رفض العمل عند الخطر الداهم (Remonstrationsrecht).",
+      "descDe": "Rettungskette Bahn, Notfallmeldung an die Notfallleitstelle, Verhalten bei 15 kV Oberleitungsabriss und gesetzliches Remonstrationsrecht.",
+      "version": "2026.1.5",
+      "lastUpdated": "2026-01-30",
+      "estimatedSize": "320 KB",
+      "itemCount": 2,
+      "colorTheme": "border-rose-600 bg-rose-500/10 text-rose-600",
+      "iconName": "AlertTriangle",
+      "items": [
+        {
+          "id": "notfall-kette",
+          "code": "Notfall-Rettungskette",
+          "category": "NOTFALL",
+          "titleAr": "سلسلة الإنقاذ وبلاغ الطوارئ (الأسئلة الخمسة 5 W-Fragen)",
+          "titleDe": "Die 5 W-Fragen der Bahn-Notfallmeldung & Rettungskette",
+          "summaryAr": "بروتوكول الاتصال بمركز طوارئ السكك (Notfallleitstelle) وإيقاف الحركة عبر الهاتف فوراً قبل البدء بتقديم الإسعافات.",
+          "summaryDe": "Ablauf der Notfallmeldung: Wo, Was, Wie viele, Welche Verletzungen, Warten auf Rückfragen. Sofortige Gleissperrung vor Betreten.",
+          "effectiveDate": "2025-10-01",
+          "version": "v2.0",
+          "keywords": [
+            "Notfall",
+            "Erste Hilfe",
+            "Notfallleitstelle",
+            "Rettung",
+            "طوارئ",
+            "إسعاف",
+            "إنقاذ"
+          ],
+          "sections": [
+            {
+              "titleAr": "صيغة بلاغ الطوارئ عبر الهاتف",
+              "titleDe": "Strukturierte Notfallmeldung",
+              "contentAr": "يجب الاتصال بمركز الطوارئ (Notfallleitstelle) أو مأمور الحركة Fdl وذكر البيانات بالترتيب: 1. أين موقع الحادث بدقة (الكيلومتر ورقم السكة)، 2. ماذا حدث، 3. كم عدد المصابين، 4. ما هي الإصابات، 5. انتظر الاستفسارات ولا تغلق الخط أولاً.",
+              "contentDe": "Erst die Gleissperrung durch den Notfallmanager bestätigen lassen, bevor Helfer in das Nachbargleis vordringen!",
+              "legalParagraph": "DB Ril 123.0101",
+              "criticalRules": [
+                "يمنع دخول المسار لإسعاف مصاب قبل التأكد من إيقاف حركة القطارات على جميع المسارات المجاورة.",
+                "في حالة الشك بوجود تيار كهربائي: عدم لمس المصاب إلا بعد إتمام التأريض الرسمي.",
+                "تحديد نقطة لقاء (Rettungstreffpunkt) لسيارات الإسعاف على أقرب طريق معبد."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "notfall-remonstration",
+          "code": "§ Remonstrationsrecht",
+          "category": "NOTFALL",
+          "titleAr": "حق رفض العمل القانوني عند انعدام شروط السلامة (Remonstrationsrecht)",
+          "titleDe": "Gesetzliches Remonstrationsrecht & Arbeitsverweigerung bei Gefahr",
+          "summaryAr": "يحق لكل عامل في السكك الحديدية رفض تنفيذ أي أمر بالنزول للمسار إذا لم تتوفر تدابير السلامة المطلوبة (غياب حارس Sipo، سوء الرؤية، انعدام الحاجز).",
+          "summaryDe": "Jeder Mitarbeiter hat das Recht und die Pflicht, Arbeiten im Gefahrenbereich zu verweigern, wenn keine ordnungsgemäße Sicherung vorliegt.",
+          "effectiveDate": "2025-07-01",
+          "version": "v1.2",
+          "keywords": [
+            "Remonstration",
+            "Gefahr",
+            "Arbeitsverweigerung",
+            "Recht",
+            "رفض العمل",
+            "خطر"
+          ],
+          "sections": [
+            {
+              "titleAr": "الحماية القانونية للعامل عند رفض العمل غير الآمن",
+              "titleDe": "Rechtlicher Schutz bei Sicherheitsverweigerung",
+              "contentAr": "ينص القانون الألماني ومعايير DGUV على أن العامل لا يتحمل أي مسؤولية تأديبية أو مالية عند رفضه العمل في نطاق الخطر إذا لاحظ عدم وجود حراسة كافية أو تعطل بوق التحذير أو انعدام مسافة الأمان.",
+              "contentDe": "Nach § 15 ArbSchG und DGUV V1 darf kein Arbeitnehmer wegen der Wahrnehmung seiner Sicherheitsrechte benachteiligt werden.",
+              "legalParagraph": "ArbSchG § 15 & DGUV Vorschrift 1 § 16",
+              "criticalRules": [
+                "إبلاغ رئيس الورشة فوراً بالسبب التقني لرفض العمل وتدوينه في السجل.",
+                "الانسحاب فوراً إلى خارج نطاق الخطر حتى يتم تصحيح الخلل وتوفير التأمين.",
+                "إخطار ممثل السلامة (Sicherheitsbeauftragter) ومجلس العمال (Betriebsrat)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pkg-arbzg-bahn",
+      "code": "ArbZG & Tarifrecht",
+      "category": "ARBEITSRECHT",
+      "titleAr": "قانون أوقات العمل وفترات الراحة الإلزامية (Arbeitszeitgesetz Bahn)",
+      "titleDe": "Arbeitszeitgesetz & Tarifliche Ruhezeiten im Gleisbau",
+      "descAr": "الحد الأقصى لساعات العمل اليومية (10 ساعات)، فترات الراحة القانونية الإلزامية بين الورديات (11 ساعة متواصلة)، الاستراحات خلال الوردية، وبدلات العمل الليلي والآحاد.",
+      "descDe": "Vorgaben nach ArbZG: 10 Std. Höchstarbeitszeit, 11 Std. ununterbrochene Ruhezeit, gesetzliche Pausen (30/45 Min) und Nachtarbeitszuschläge.",
+      "version": "2026.3.1",
+      "lastUpdated": "2026-03-15",
+      "estimatedSize": "280 KB",
+      "itemCount": 2,
+      "colorTheme": "border-purple-500 bg-purple-500/10 text-purple-600",
+      "iconName": "Scale",
+      "items": [
+        {
+          "id": "arbzg-ruhezeit",
+          "code": "ArbZG § 3, § 4, § 5",
+          "category": "ARBEITSRECHT",
+          "titleAr": "ساعات العمل القصوى وفترة الراحة الإلزامية (11 ساعة)",
+          "titleDe": "Höchstarbeitszeit, Ruhepausen & 11 Stunden Ruhezeit",
+          "summaryAr": "لا يجوز تجاوز 10 ساعات عمل فعلية في اليوم. يلزم أخذ راحة 11 ساعة كاملة بين نهاية الوردية وبداية الوردية التالية دون أي انقطاع.",
+          "summaryDe": "Tägliche Arbeitszeit darf 10 Stunden nicht überschreiten. Nach Beendigung der Schicht müssen mindestens 11 Stunden ununterbrochene Ruhezeit folgen.",
+          "effectiveDate": "2025-01-01",
+          "version": "v2.1",
+          "keywords": [
+            "ArbZG",
+            "Ruhezeit",
+            "Höchstarbeitszeit",
+            "Pause",
+            "ساعات العمل",
+            "فترة راحة",
+            "استراحة"
+          ],
+          "sections": [
+            {
+              "titleAr": "جدول الاستراحات اليومية القانونية",
+              "titleDe": "Gesetzliche Pausenstaffelung",
+              "contentAr": "يجب ألا يعمل الموظف أكثر من 6 ساعات متواصلة دون استراحة. عند العمل من 6 إلى 9 ساعات: استراحة 30 دقيقة إلزامية. عند العمل أكثر من 9 ساعات: استراحة 45 دقيقة إلزامية.",
+              "contentDe": "Arbeitnehmer dürfen nicht länger als 6 Stunden hintereinander ohne Ruhepause beschäftigt werden. Bei 6-9 Std: mind. 30 Min, über 9 Std: mind. 45 Min.",
+              "legalParagraph": "ArbZG § 4 & § 5",
+              "criticalRules": [
+                "استراحة الوردية لا تقل كل فترة مجزأة منها عن 15 دقيقة.",
+                "في الورديات الليلية: تخفيض ساعات العمل والمراقبة الصحية الطبية الدورية كل سنتين.",
+                "الراحة الأسبوعية: يوم راحة كامل مدته 35 ساعة متواصلة على الأقل كل أسبوع."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "arbzg-zuschlaege",
+          "code": "Tarifvertrag Gleisbau",
+          "category": "ARBEITSRECHT",
+          "titleAr": "بدلات الورديات الليلية وعطلات نهاية الأسبوع والأعياد (Zulagen)",
+          "titleDe": "Zulagen für Nachtarbeit, Sonntags- & Feiertagsarbeit",
+          "summaryAr": "الاستحقاقات المالية الإضافية لساعات العمل الشاقة: علاوة العمل الليلي (Nachtarbeit من 20:00 إلى 06:00)، علاوة الأحد (Sonntagszuschlag)، وعلاوة الأعياد الرسمية (Feiertage).",
+          "summaryDe": "Regelt steuerfreie Nachtzuschläge (25% bis 40%), Sonntagszuschlag (50%) und Feiertagszuschlag (125% bis 150%) nach EStG § 3b.",
+          "effectiveDate": "2026-01-01",
+          "version": "v2.3",
+          "keywords": [
+            "Zulagen",
+            "Nachtzuschlag",
+            "Sonntagszuschlag",
+            "Feiertag",
+            "علاوة ليلي",
+            "بدلات",
+            "أحد"
+          ],
+          "sections": [
+            {
+              "titleAr": "النسب المئوية المعفاة من الضرائب",
+              "titleDe": "Steuerfreie Zuschlagssätze nach § 3b EStG",
+              "contentAr": "تُمنح بدلات العمل الليلي معفاة من الضرائب بنسبة 25% من الساعة 20:00 إلى 06:00، وبنسبة 40% من الساعة 00:00 إلى 04:00 في حال بدأت الوردية قبل منتصف الليل. عمل يوم الأحد يمنح 50% إضافية.",
+              "contentDe": "Nachtarbeit (20:00 - 06:00 Uhr): 25% steuerfrei. Nachtarbeit (00:00 - 04:00 Uhr): 40%. Sonntagsarbeit: 50%. Feiertagsarbeit: 125% bzw. 150%.",
+              "legalParagraph": "EStG § 3b & Bundesrahmentarifvertrag Bau (BRTV)",
+              "criticalRules": [
+                "توثيق ساعات البدء والانتهاء بدقة بالدقيقة في سجل Stundenzettel.",
+                "جمع بدلات الليل مع بدلات الأحد مسموح قانونياً في نفس الوقت.",
+                "بدل الوجبات اليومي (Verpflegungspauschale / Auslöse) يُستحق عند الغياب أكثر من 8 ساعات أو 24 ساعة."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
