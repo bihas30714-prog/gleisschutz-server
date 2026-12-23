@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: gleisschutz-server
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GEMINI_API_KEY
+        sync: false # paste the real key in the Render dashboard, never in code
+      - key: GOOGLE_MAPS_PLATFORM_KEY
+        sync: false
+      - key: RATE_LIMIT_MAX
+        value: "30"
+      - key: AI_RATE_LIMIT_MAX
+        value: "10"
